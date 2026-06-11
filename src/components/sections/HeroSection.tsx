@@ -192,7 +192,7 @@ export default function HeroSection() {
               Get Free Quote <ArrowRight size={20} />
             </Link>
             <a
-              href='tel:+441234567890'
+              href='tel:9073828784'
               className='btn-secondary text-lg px-8 py-4 rounded-full min-w-[200px] justify-center'
               style={{
                 borderColor: 'rgba(255,255,255,0.4)',

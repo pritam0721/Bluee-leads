@@ -40,7 +40,7 @@ export default function Footer() {
                 Get Free Quote <ArrowRight size={16} />
               </Link>
               <a
-                href='tel:+441234567890'
+                href='tel:9073828784'
                 className='btn-secondary'
                 style={{ borderColor: 'white', color: 'white' }}
               >
@@ -74,14 +74,16 @@ export default function Footer() {
             </p>
             {/* Certifications */}
             <div className='flex flex-wrap gap-2'>
-              {['ISO 27001', 'GDPR', 'ICO Reg.', 'DMA Member'].map((cert) => (
-                <span
-                  key={cert}
-                  className='text-xs px-3 py-1 rounded-full bg-blue-900/50 border border-blue-700/50 text-blue-300'
-                >
-                  {cert}
-                </span>
-              ))}
+              {['ISO 27001', 'GDPR', 'ICO 2C007676', 'DMA Member'].map(
+                (cert) => (
+                  <span
+                    key={cert}
+                    className='text-xs px-3 py-1 rounded-full bg-blue-900/50 border border-blue-700/50 text-blue-300'
+                  >
+                    {cert}
+                  </span>
+                ),
+              )}
             </div>
           </div>
 
@@ -143,27 +145,27 @@ export default function Footer() {
                   className='text-blue-400 mt-0.5 flex-shrink-0'
                 />
                 <span className='text-gray-400 text-sm'>
-                  1 Business Park, Innovation Drive
+                  71-75 Shelton Street, Covent Garden
                   <br />
-                  London, EC1A 1BB, United Kingdom
+                  London WC2H 9JQ, United Kingdom
                 </span>
               </li>
               <li>
                 <a
-                  href='tel:+441234567890'
+                  href='tel:9073828784'
                   className='flex items-center gap-3 text-gray-400 hover:text-blue-400 transition-colors text-sm'
                 >
                   <Phone size={16} className='text-blue-400 flex-shrink-0' />
-                  +44 (0) 123 456 7890
+                  907-382-8784
                 </a>
               </li>
               <li>
                 <a
-                  href='mailto:hello@blueeleads.co.uk'
+                  href='mailto:dilip@blueelead.com'
                   className='flex items-center gap-3 text-gray-400 hover:text-blue-400 transition-colors text-sm'
                 >
                   <Mail size={16} className='text-blue-400 flex-shrink-0' />
-                  hello@blueeleads.co.uk
+                  dilip@blueelead.com
                 </a>
               </li>
             </ul>
