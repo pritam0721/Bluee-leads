@@ -74,7 +74,7 @@ export default function Footer() {
             </p>
             {/* Certifications */}
             <div className='flex flex-wrap gap-2'>
-              {['ISO 27001', 'GDPR', 'ICO 2C007676', 'DMA Member'].map(
+              {['ISO 27001', 'GDPR', 'ICO ZC007676', 'DMA Member'].map(
                 (cert) => (
                   <span
                     key={cert}

@@ -33,7 +33,7 @@ export default function PrivacyPolicyPage() {
               {
                 title: '1. Introduction',
                 content:
-                  "Bluee Leads Marketing Limited ('we', 'us', 'our') is committed to protecting and respecting your privacy. This policy explains how we collect, use and protect personal data in compliance with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018. Our ICO registration number is 2C007676 (registered 05 October 2025, expires 04 October 2026). Our registered address is 71-75 Shelton Street, Covent Garden, London WC2H 9JQ.",
+                  "Bluee Leads Marketing Limited ('we', 'us', 'our') is committed to protecting and respecting your privacy. This policy explains how we collect, use and protect personal data in compliance with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018. Our ICO registration number is ZC007676 (registered 05 October 2025, expires 04 October 2026). Our registered address is 71-75 Shelton Street, Covent Garden, London WC2H 9JQ.",
               },
               {
                 title: '2. Data We Collect',
