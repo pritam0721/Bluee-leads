@@ -1,11 +1,11 @@
 {
     "schema_version": 2,
-    "commit": "49f0929e880d6cf49cf74ad1aa69321414a8e796",
-    "indexed_at": "2026-12-02T11:56:51Z",
+    "commit": "ac484056bdaa59fd0ac151ad932c6214a4bba941",
+    "indexed_at": "2026-12-02T12:33:50Z",
     "project": "C-Users-prita-OneDrive-Desktop-BlueLeeds-bluee-leads",
     "nodes": 287,
     "edges": 468,
     "original_size": 3604480,
-    "compressed_size": 333735,
+    "compressed_size": 330456,
     "compression_level": 3
 }
