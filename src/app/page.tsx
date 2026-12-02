@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import HeroSection from "@/components/sections/HeroSection";
-import ServicesSection from "@/components/sections/ServicesSection";
-import WhyChooseUs from "@/components/sections/WhyChooseUs";
-import SavingsCalculator from "@/components/sections/SavingsCalculator";
-import AboutSection from "@/components/sections/AboutSection";
-import TrustMarquee from "@/components/sections/TrustMarquee";
-import Testimonials from "@/components/sections/Testimonials";
-import BlogPreview from "@/components/sections/BlogPreview";
+import HeroSection from "@/features/marketing/components/hero-section";
+import ServicesSection from "@/features/marketing/components/services-section";
+import WhyChooseUs from "@/features/marketing/components/why-choose-us";
+import SavingsCalculator from "@/features/marketing/components/savings-calculator";
+import AboutSection from "@/features/marketing/components/about-section";
+import TrustMarquee from "@/features/marketing/components/trust-marquee";
+import Testimonials from "@/features/marketing/components/testimonials";
+import BlogPreview from "@/features/blogs/components/blog-preview";
 
 export const metadata: Metadata = {
   title: "Bluee Leads Marketing Limited | BPO & Lead Generation UK",

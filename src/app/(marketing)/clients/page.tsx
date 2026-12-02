@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { FadeIn, StaggerGroup } from "@/components/animations/FadeIn";
-import Testimonials from "@/components/sections/Testimonials";
+import { FadeIn, StaggerGroup } from "@/components/ui/fade-in";
+import Testimonials from "@/features/marketing/components/testimonials";
 
 export const metadata: Metadata = {
   title: "Our Clients",

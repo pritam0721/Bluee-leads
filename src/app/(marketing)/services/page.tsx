@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import ServicesSection from "@/components/sections/ServicesSection";
-import { FadeIn } from "@/components/animations/FadeIn";
+import ServicesSection from "@/features/marketing/components/services-section";
+import { FadeIn } from "@/components/ui/fade-in";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 

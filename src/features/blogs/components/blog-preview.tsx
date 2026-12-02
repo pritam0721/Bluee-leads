@@ -1,37 +1,8 @@
 import Link from "next/link";
 import { ArrowRight, Clock, Tag } from "lucide-react";
-import { getAllBlogs } from "@/lib/content";
+import { getAllBlogs } from "@/features/blogs/services/content";
+import { fallbackPreviewPosts } from "@/features/blogs/data/fallback-posts";
 import { formatDate } from "@/lib/utils";
-
-const fallbackPosts = [
-  {
-    slug: "how-data-quality-drives-successful-lead-generation",
-    title: "How Data Quality Drives Successful Lead Generation",
-    excerpt: "Clean, accurate data is the cornerstone of every successful outbound campaign. Discover why data quality should be your first investment.",
-    date: "2026-03-10",
-    author: "Bluee Leads Team",
-    category: "Lead Generation",
-    readTime: "5 min read",
-  },
-  {
-    slug: "top-5-metrics-to-measure-inbound-customer-service-success",
-    title: "Top 5 Metrics to Measure Inbound Customer Service Success",
-    excerpt: "Are your inbound agents delivering? Track these five key performance indicators to optimise your customer service operation.",
-    date: "2026-03-15",
-    author: "Bluee Leads Team",
-    category: "Customer Service",
-    readTime: "4 min read",
-  },
-  {
-    slug: "the-roi-of-outsourced-telemarketing-for-uk-smes",
-    title: "The ROI of Outsourced Telemarketing for UK SMEs",
-    excerpt: "A deep-dive into the financial case for BPO telemarketing partnerships — with real client data and payback period analysis.",
-    date: "2026-03-20",
-    author: "Bluee Leads Team",
-    category: "BPO Strategy",
-    readTime: "7 min read",
-  },
-];
 
 const categoryColors: Record<string, string> = {
   "Lead Generation": "#0057ff",
@@ -42,13 +13,8 @@ const categoryColors: Record<string, string> = {
 };
 
 export default async function BlogPreview() {
-  let posts = fallbackPosts;
-  try {
-    const fetched = getAllBlogs();
-    if (fetched.length > 0) posts = fetched.slice(0, 3) as typeof fallbackPosts;
-  } catch {
-    // use fallback
-  }
+  const fetchedPosts = getAllBlogs();
+  const posts = fetchedPosts.length > 0 ? fetchedPosts.slice(0, 3) : fallbackPreviewPosts;
 
   return (
     <section id="blog-preview" className="pt-24 pb-12 bg-white">

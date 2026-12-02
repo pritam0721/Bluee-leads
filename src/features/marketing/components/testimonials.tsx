@@ -1,8 +1,7 @@
 "use client";
 
-import { useRef } from "react";
 import { Star, Quote } from "lucide-react";
-import { StaggerGroup } from "@/components/animations/FadeIn";
+import { StaggerGroup } from "@/components/ui/fade-in";
 
 const testimonials = [
   {

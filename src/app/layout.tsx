@@ -18,7 +18,6 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://blueeleads.com'),
   title: {
     default: 'Bluee Leads Marketing Limited | BPO & Lead Generation UK',
     template: '%s | Bluee Leads Marketing Limited',
@@ -68,7 +67,7 @@ export default function RootLayout({
       <head>
         <link rel='icon' href='/favicon.ico' />
       </head>
-      <body className='min-h-screen flex flex-col antialiased mb-4'>
+      <body className='min-h-dvh flex flex-col antialiased mb-4'>
         <Navbar />
         <main className='flex-1'>{children}</main>
         <Footer />

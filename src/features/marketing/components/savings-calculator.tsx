@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { PoundSterling, TrendingDown, Users, ArrowRight } from "lucide-react";
+import { TrendingDown, Users, ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -104,13 +104,13 @@ export default function SavingsCalculator() {
 
         <div
           ref={sectionRef}
-          className="max-w-auto mx-auto rounded-3xl overflow-hidden  "
-          style={{ boxShadow: "0 20px 80px rgba(0,87,255,0.15)", padding: "1.5rem" }}
+          className="w-full max-w-5xl mx-auto rounded-3xl overflow-hidden p-3 sm:p-6"
+          style={{ boxShadow: "0 20px 80px rgba(0,87,255,0.15)" }}
         >
           {/* Calculator Panel */}
-          <div className="grid md:grid-cols-2  gap-5" >
+          <div className="grid md:grid-cols-2 gap-5">
             {/* Slider Side */}
-            <div className="p-10 bg-white max " style={{padding: '2.5rem 2.75rem',borderRadius: '1.5rem' }}>
+            <div className="min-w-0 rounded-3xl bg-white p-5 sm:p-8 lg:p-10">
               <div className="flex items-center gap-3 mb-8">
                 <div className="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center">
                   <Users size={20} className="text-blue-600" />
@@ -180,8 +180,8 @@ export default function SavingsCalculator() {
 
             {/* Results Side */}
             <div
-              className="p-10 flex flex-col justify-center "
-              style={{ background: "linear-gradient(135deg, #050d1f 0%, #041233 100%)",padding: '2.5rem 2.75rem',borderRadius: '1.5rem' , gap: '1rem' }}
+              className="min-w-0 flex flex-col justify-center gap-4 rounded-3xl p-5 sm:p-8 lg:p-10"
+              style={{ background: "linear-gradient(135deg, #050d1f 0%, #041233 100%)" }}
             >
               {/* Monthly Savings */}
               <div className="mb-8">
@@ -190,7 +190,7 @@ export default function SavingsCalculator() {
                   <span className="text-gray-400 text-sm">Monthly Savings</span>
                 </div>
                 <div className="flex items-end gap-2">
-                  <span ref={savingsRef} className="text-5xl font-black text-cyan-400">
+                  <span ref={savingsRef} className="text-3xl font-black text-cyan-400 sm:text-4xl lg:text-5xl">
                     {formatGBP(calc.savings)}
                   </span>
                 </div>

@@ -64,7 +64,7 @@ export default function HeroSection() {
     <section
       ref={containerRef}
       id='hero'
-      className='relative min-h-screen flex items-center overflow-hidden'
+      className='relative min-h-dvh flex items-center overflow-hidden'
     >
       {/* Background Images with crossfade */}
       {bgImages.map((src, i) => (
@@ -115,7 +115,7 @@ export default function HeroSection() {
       />
 
       {/* Content */}
-      <div className='container-xl relative z-20 pt-32 pb-24 flex flex-col justify-center min-h-[80vh]'>
+      <div className='container-xl relative z-20 pt-32 pb-24 flex flex-col justify-center min-h-[80dvh]'>
         <div className='flex flex-col items-center text-center  mx-auto space-y-12'>
           {/* Main Hero Header area spanning Eyebrow, H1, Subtitle */}
           <div className='flex flex-col items-center space-y-8'>
