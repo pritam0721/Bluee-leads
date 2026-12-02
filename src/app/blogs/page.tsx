@@ -1,23 +1,15 @@
 import type { Metadata } from "next";
-import { getAllBlogs } from "@/lib/content";
+import { getAllBlogs } from "@/features/blogs/services/content";
+import { fallbackPosts } from "@/features/blogs/data/fallback-posts";
 import { formatDate } from "@/lib/utils";
 import Link from "next/link";
 import { ArrowRight, Clock, Tag } from "lucide-react";
-import { FadeIn, StaggerGroup } from "@/components/animations/FadeIn";
+import { FadeIn, StaggerGroup } from "@/components/ui/fade-in";
 
 export const metadata: Metadata = {
   title: "Blog & Insights",
   description: "Expert insight on B2B telemarketing, lead generation, BPO best practices and UK sales strategy from the Bluee Leads team.",
 };
-
-const fallback = [
-  { slug: "how-data-quality-drives-successful-lead-generation", title: "How Data Quality Drives Successful Lead Generation", excerpt: "Clean, accurate data is the cornerstone of every successful outbound campaign.", date: "2026-03-10", author: "Bluee Leads Team", category: "Lead Generation", readTime: "5 min read" },
-  { slug: "top-5-metrics-to-measure-inbound-customer-service-success", title: "Top 5 Metrics to Measure Inbound Customer Service Success", excerpt: "Are your inbound agents delivering? Track these five key KPIs.", date: "2026-03-15", author: "Bluee Leads Team", category: "Customer Service", readTime: "4 min read" },
-  { slug: "the-roi-of-outsourced-telemarketing-for-uk-smes", title: "The ROI of Outsourced Telemarketing for UK SMEs", excerpt: "A deep-dive into the financial case for BPO telemarketing partnerships.", date: "2026-03-20", author: "Bluee Leads Team", category: "BPO Strategy", readTime: "7 min read" },
-  { slug: "gdpr-b2b-cold-calling-what-you-need-to-know", title: "GDPR & B2B Cold Calling: What You Need to Know", excerpt: "Demystifying GDPR for outbound B2B telemarketing — what's allowed, what's not.", date: "2026-03-25", author: "Bluee Leads Team", category: "Compliance", readTime: "6 min read" },
-  { slug: "appointment-setting-best-practices-2026", title: "Appointment Setting Best Practices for 2026", excerpt: "Proven techniques our top-performing agents use to secure high-quality meetings.", date: "2026-04-01", author: "Bluee Leads Team", category: "Telemarketing", readTime: "5 min read" },
-  { slug: "building-a-b2b-lead-generation-machine", title: "Building a B2B Lead Generation Machine", excerpt: "How to design a scalable, consistent lead generation operation using BPO partnerships.", date: "2026-04-08", author: "Bluee Leads Team", category: "Lead Generation", readTime: "8 min read" },
-];
 
 const catColors: Record<string, string> = {
   "Lead Generation": "#0057ff",
@@ -29,11 +21,8 @@ const catColors: Record<string, string> = {
 };
 
 export default async function BlogsPage() {
-  let posts = fallback;
-  try {
-    const fetched = getAllBlogs();
-    if (fetched.length > 0) posts = fetched as typeof fallback;
-  } catch {}
+  const fetchedPosts = getAllBlogs();
+  const posts = fetchedPosts.length > 0 ? fetchedPosts : fallbackPosts;
 
   return (
     <div className="pt-20">

@@ -78,9 +78,9 @@ export default function ServicesSection() {
 
   useGSAP(
     () => {
-      const cards = gsap.utils.toArray('.service-card');
+      const cards = gsap.utils.toArray<HTMLElement>('.service-card');
 
-      cards.forEach((card: any) => {
+      cards.forEach((card) => {
         gsap.from(card, {
           opacity: 0,
           y: 30,

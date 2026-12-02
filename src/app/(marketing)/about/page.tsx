@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { FadeIn, StaggerGroup } from "@/components/animations/FadeIn";
+import { FadeIn, StaggerGroup } from "@/components/ui/fade-in";
 import { CheckCircle, Users, Target, Award, Globe } from "lucide-react";
 import Link from "next/link";
 

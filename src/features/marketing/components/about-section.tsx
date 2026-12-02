@@ -139,7 +139,7 @@ export default function AboutSection() {
 
             {/* Floating badge */}
             <div
-              className="absolute -top-6 -right-6 md:-top-8 md:-right-8 z-10 rounded-2xl px-6 py-5 shadow-2xl"
+              className="absolute top-4 right-4 md:top-6 md:right-6 z-10 rounded-2xl px-6 py-5 shadow-2xl"
               style={{ background: "linear-gradient(135deg, #0057ff, #003cbf)" ,padding:".5rem .5rem"}}
             >
               <div className="text-white text-2xl font-black">10+</div>
@@ -148,7 +148,7 @@ export default function AboutSection() {
 
             {/* Floating ISO badge */}
             <div
-              className="absolute -bottom-6 -left-6 md:-bottom-8 md:-left-8 z-10 rounded-2xl px-6 py-5 shadow-2xl bg-white border border-gray-100"
+              className="absolute top-4 left-4 md:top-6 md:left-6 z-10 rounded-2xl px-6 py-5 shadow-2xl bg-white border border-gray-100"
               style={{padding:".5rem .5rem"}}
             >
               <div className="flex items-center gap-2">

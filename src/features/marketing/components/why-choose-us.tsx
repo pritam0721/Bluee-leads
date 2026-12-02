@@ -5,7 +5,7 @@ import { useGSAP } from '@gsap/react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Shield, TrendingDown, Clock, Award, Users, Globe } from 'lucide-react';
-import { CountUp } from '@/components/animations/FadeIn';
+import { CountUp } from '@/components/ui/fade-in';
 
 gsap.registerPlugin(ScrollTrigger);
 

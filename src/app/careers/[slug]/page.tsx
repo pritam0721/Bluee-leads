@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
-import { getJobBySlug, getAllJobs } from '@/lib/content';
+import { getJobBySlug, getAllJobs } from '@/features/careers/services/content';
+import { fallbackJobsBySlug } from '@/features/careers/data/fallback-jobs';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { ArrowLeft, MapPin, Clock, Briefcase, Send } from 'lucide-react';
@@ -9,59 +10,21 @@ interface Props {
 }
 
 export async function generateStaticParams() {
-  try {
-    return getAllJobs().map((j) => ({ slug: j.slug }));
-  } catch {
-    return [];
-  }
+  return getAllJobs().map((job) => ({ slug: job.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  try {
-    const job = getJobBySlug(slug);
-    if (!job) return {};
-    return { title: `${job.title} – Careers`, description: job.description };
-  } catch {
-    return {};
-  }
+  const job = getJobBySlug(slug);
+  if (!job) return {};
+  return { title: `${job.title} – Careers`, description: job.description };
 }
-
-const fallbackJobs: Record<
-  string,
-  {
-    title: string;
-    department: string;
-    location: string;
-    type: string;
-    salary: string;
-    posted: string;
-    description: string;
-  }
-> = {
-  'Voice-Processing-Associate': {
-    title: 'Voice-Processing-Associate',
-    department: 'Agent',
-    location: 'Remote',
-    type: 'Full-time',
-    salary: '₹9,000 – ₹20,000 + commission',
-    posted: '2026-04-10',
-    description:
-      'Conduct CATI surveys and analyse data to deliver actionable market intelligence.',
-  },
-};
 
 export default async function CareerDetailPage({ params }: Props) {
   const { slug } = await params;
-  let job = null;
-  try {
-    job = getJobBySlug(slug);
-  } catch {}
-  if (!job) {
-    const fallback = fallbackJobs[slug];
-    if (!fallback) notFound();
-    job = { slug, ...fallback };
-  }
+  const fallback = fallbackJobsBySlug[slug];
+  const job = getJobBySlug(slug) ?? (fallback ? { slug, ...fallback } : null);
+  if (!job) notFound();
 
   return (
     <div className='pt-20'>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { getBlogBySlug, getAllBlogs } from "@/lib/content";
+import { getBlogBySlug, getAllBlogs } from "@/features/blogs/services/content";
+import { fallbackPostDetails } from "@/features/blogs/data/fallback-posts";
 import { formatDate } from "@/lib/utils";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -10,48 +11,20 @@ interface Props {
 }
 
 export async function generateStaticParams() {
-  try {
-    const blogs = getAllBlogs();
-    return blogs.map((b) => ({ slug: b.slug }));
-  } catch {
-    return [];
-  }
+  return getAllBlogs().map((blog) => ({ slug: blog.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  try {
-    const post = getBlogBySlug(slug);
-    if (!post) return {};
-    return { title: post.title, description: post.excerpt };
-  } catch {
-    return {};
-  }
+  const post = getBlogBySlug(slug);
+  if (!post) return {};
+  return { title: post.title, description: post.excerpt };
 }
 
 export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
-  let post = null;
-  try { post = getBlogBySlug(slug); } catch {}
-
-  if (!post) {
-    // Show placeholder for static fallback posts
-    const placeholders: Record<string, { title: string; excerpt: string; date: string; author: string; category: string; readTime: string; content: string }> = {
-      "how-data-quality-drives-successful-lead-generation": {
-        title: "How Data Quality Drives Successful Lead Generation",
-        excerpt: "Clean, accurate data is the cornerstone of every successful outbound campaign.",
-        date: "2026-03-10",
-        author: "Bluee Leads Team",
-        category: "Lead Generation",
-        readTime: "5 min read",
-        content: `## Why Data Quality Matters\n\nIn outbound B2B telemarketing, your data is your most valuable asset. Before a single call is made, the quality of your contact list determines whether your campaign will succeed or fail.\n\n## Key Data Quality Factors\n\n- **Accuracy**: Is the contact information current and correct?\n- **Completeness**: Do you have all the fields needed to personalise outreach?\n- **Relevance**: Does the contact match your ideal customer profile?\n- **Compliance**: Has the data been sourced and maintained in line with UK GDPR?\n\n## Our Approach at Bluee Leads\n\nEvery campaign we run starts with a data audit. We cleanse, enrich and validate your existing data before a single call is made — typically improving connection rates by 30-50%.\n\n## Conclusion\n\nInvesting in data quality before your campaign launch is the single highest-ROI action you can take. Contact us today to discuss how data cleansing and enrichment can transform your campaign performance.`,
-      },
-    };
-    const fallbackPost = placeholders[slug];
-    if (!fallbackPost) notFound();
-    return renderPost({ slug, ...fallbackPost });
-  }
-
+  const post = getBlogBySlug(slug) ?? fallbackPostDetails[slug];
+  if (!post) notFound();
   return renderPost(post);
 }
 

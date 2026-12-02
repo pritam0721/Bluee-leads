@@ -35,13 +35,16 @@ export default function Footer() {
                 Expert BPO services. Save up to 70% vs. in-house teams.
               </p>
             </div>
-            <div className='flex gap-4 flex-shrink-0'>
-              <Link href='/contact' className='btn-white'>
+            <div className='flex w-full flex-col gap-4 sm:w-auto sm:flex-row'>
+              <Link
+                href='/contact'
+                className='btn-white w-full justify-center sm:w-auto'
+              >
                 Get Free Quote <ArrowRight size={16} />
               </Link>
               <a
                 href='tel:9073828784'
-                className='btn-secondary'
+                className='btn-secondary w-full justify-center sm:w-auto'
                 style={{ borderColor: 'white', color: 'white' }}
               >
                 <Phone size={16} /> Call Now

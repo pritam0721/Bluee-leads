@@ -31,7 +31,6 @@ const navLinks = [
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const navRef = useRef<HTMLElement>(null);
   const pathname = usePathname();
 
@@ -112,8 +111,6 @@ export default function Navbar() {
                         ? 'text-gray-700 hover:text-blue-600'
                         : 'text-white/90 hover:text-white'
                     }`}
-                    onMouseEnter={() => setActiveDropdown(link.label)}
-                    onMouseLeave={() => setActiveDropdown(null)}
                   >
                     {link.label}
                     <ChevronDown
@@ -138,8 +135,6 @@ export default function Navbar() {
                 {link.children && (
                   <div
                     className='absolute top-full left-0 mt-2 w-56 bg-white rounded-2xl shadow-xl border border-gray-100 py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-1 group-hover:translate-y-0'
-                    onMouseEnter={() => setActiveDropdown(link.label)}
-                    onMouseLeave={() => setActiveDropdown(null)}
                   >
                     {link.children.map((child) => (
                       <Link
@@ -169,7 +164,7 @@ export default function Navbar() {
             </a>
             <Link
               href='/contact'
-              className='hidden md:inline-flex btn-primary text-sm py-2.5 px-5'
+              className='!hidden md:!inline-flex btn-primary text-sm py-2.5 px-5'
             >
               Get Free Quote
             </Link>
