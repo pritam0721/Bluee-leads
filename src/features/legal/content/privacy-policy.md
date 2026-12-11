@@ -230,37 +230,37 @@ The following directory identifies organisations listed in connection with our s
 
 Marketing service providers may help organisations understand customer requirements, tailor relevant products and services, validate information, prevent fraud and communicate more effectively across permitted marketing channels. Where we engage such providers, we assess their role, applicable permissions and safeguards, and establish appropriate contractual arrangements. The following directory includes providers identified in our marketing arrangements, including historical relationships; it does not establish that each provider is currently engaged or receives your information.
 
-- Aura Media Group Limited — Privacy information / website
+- Aura Media Group Limited — [Privacy information / website](https://www.auramediagroup.co.uk/privacy-policy)
 
-- Future Choice Marketing Survey — Privacy information / website
+- Future Choice Marketing Survey — [Privacy information / website](http://futurechoicemarketingsurvey.co.uk/privacy-policy/)
 
-- Lead 365 Limited — Privacy information / website
+- Lead 365 Limited — [Privacy information / website](http://www.lead365.co.uk/privacy-policy/)
 
-- Choose Leads Limited — Privacy information / website
+- Choose Leads Limited — [Privacy information / website](https://www.chooseleads.co.uk/wp-content/uploads/2019/09/Privacy-Policy.pdf)
 
-- Marketing Town — Privacy information / website
+- Marketing Town — [Privacy information / website](https://m-t.io/privacy-policy)
 
-- Perfect Ingenuity Limited — Privacy information / website
+- Perfect Ingenuity Limited — [Privacy information / website](https://www.perfectingenuity.com/privacy-policy.html)
 
-- Straight Forward Media — Privacy information / website
+- Straight Forward Media — [Privacy information / website](https://www.sfmd.co.uk/privacy)
 
-- The Lead People Limited — Privacy information / website
+- The Lead People Limited — [Privacy information / website](https://www.theleadpeopleltd.com/privacy-policy)
 
-- Whitegold Media Limited — Privacy information / website
+- Whitegold Media Limited — [Privacy information / website](http://www.whitegoldmedia.com/privacy-policy/)
 
-- Scottish Power — Privacy information / website
+- Scottish Power — [Privacy information / website](https://www.scottishpower.co.uk/legal/privacy-policy)
 
-- Octopus Energy Limited — Privacy information / website
+- Octopus Energy Limited — [Privacy information / website](https://octopus.energy/policies/privacy-policy/)
 
-- ESB Energy — Privacy information / website
+- ESB Energy — [Privacy information / website](https://www.esbenergy.co.uk/our-policies)
 
-- Bulb Energy — Privacy information / website
+- Bulb Energy — [Privacy information / website](https://bulb.co.uk/privacy/)
 
-- Data Blazers Inc. — Privacy information / website
+- Data Blazers Inc. — [Privacy information / website](https://datablazersph.com/privacy-policy-2/)
 
-- Matters Family — Privacy information / website
+- Matters Family — [Privacy information / website](https://mhcimatters-ph.com/)
 
-- O2 — Privacy information / website
+- O2 — [Privacy information / website](https://www.o2.co.uk/termsandconditions/privacy-policy/)
 
 ### 7.4 Analytics, Data Matching and Validation
 
