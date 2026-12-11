@@ -1,440 +1,415 @@
-**Last updated: 2nd December 2026
+# PRIVACY POLICY
 
-This Privacy Policy describes our policies and procedures on the collection, use and disclosure of your information when you use the Service and tells you about your privacy rights and how the law protects you
+## BLUEE LEAD MARKETING LIMITED
 
-We use Your Personal data to provide and improve the Service. By using
+Website: https://blueelead.com  |  Last updated: 11th of December 2026
 
-the Service, You agree to the collection and use of information in accordance with this Privacy Policy.
+## 1. Who We Are
 
-INFORMATION ABOUT BLUEE LEAD MARKETING LIMITED
+This Privacy Policy explains how BLUEE LEAD MARKETING LIMITED (“Bluee Lead”, “we”, “us” or “our”) collects, uses, stores, shares and protects personal information, and explains the rights available to individuals under applicable data-protection law.
 
-BLUEE LEAD MARKETING LIMITED is a company registered in the United Kingdom with Company No. 16749370. Our registered office address is 71–75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ. We are also registered with the Information Commissioner's Office with ICO No. ZC007676.
+BLUEE LEAD MARKETING LIMITED is a company registered in England and Wales under company number 16749370. Its registered office is 71–75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ. Our website is https://blueelead.com.
 
-Interpretation and Definitions
+ICO registration number: ZC007676.
 
-==============================
+For the purposes of UK data-protection law, Bluee Lead acts as a controller when it decides why and how personal information is processed. In some arrangements, we may act as a processor on behalf of a client or another controller. The role we perform depends on the specific service and contractual arrangement.
 
-Interpretation
+## 2. Scope of This Policy
 
-————–
+This Policy applies when you visit our website, contact us, take part in a telephone survey, respond to an enquiry, provide information to us, or whose information we receive from a third-party data supplier or business partner for a permitted business purpose.
 
-The words of which the initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or in plural.
+This Policy should be read together with any campaign-specific privacy information, collection notice, consent statement or other notice shown or read to you when your information is collected. If a campaign-specific notice explains a particular use in more detail, that notice should be read alongside this Policy.
 
-Definitions
+## 3. Personal Information We Collect
 
-———–
+The information we collect depends on how you interact with us and the campaign or service concerned. It may include:
 
-For the purposes of this Privacy Policy:
+- Identity and contact details, such as first name, surname, telephone number, email address and postal address.
 
-- Account means a unique account created for you to access our Service or parts of our Service.
+- Enquiry and survey information, including answers you provide during a telephone survey, information about products or services you have used, and details relevant to the subject of your enquiry.
 
-- Company (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to BLUEE LEAD MARKETING LIMITED, 71–75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ.
-For the purpose of the GDPR, the Company is the Data Controller.
+- Campaign qualification information, such as whether you meet the criteria for a particular enquiry or referral. We aim to collect only information relevant to the stated purpose.
 
-- Cookies are small files that are placed on your computer, mobile device or any other device by a website, containing the details of your browsing history on that website among its many uses.
+- Communication and preference information, such as contact preferences, consent or objection records, opt-out requests, suppression information and the date, time and method by which a preference was recorded.
 
-- Country refers to: United Kingdom
+- Call and quality-assurance information, including call recordings, call notes, call outcomes, quality reviews, complaint records and relevant audit information.
 
-- Data Controller, for the purposes of the GDPR (General Data Protection Regulation), refers to the Company as the legal person which alone or jointly with others determines the purposes and means of the processing of
-Personal Data.
+- Website and technical information, such as IP address, browser type and version, device information, pages viewed, dates and times of visits, approximate usage information, diagnostic data and cookie identifiers, where collected.
 
-- Device means any device that can access the Service such as a computer, a cellphone or a digital tablet.
+- Information supplied by third parties, such as data suppliers, lead-generation partners or campaign partners, together with available source, collection, consent and provenance information.
 
-- Personal Data is any information that relates to an identified or identifiable individual.
-For the purposes for GDPR, Personal Data means any information relating to you such as a name, an identification number, location data, and online identifier or to one or more factors specific to the physical, physiological, genetic, mental, economic, cultural or social identity.
+We do not intend to collect special-category personal data unless it is necessary for a specific, properly assessed purpose and an appropriate condition under data-protection law applies. Please do not provide sensitive information unless it is specifically requested and you understand why it is needed.
 
-- Service refers to the Website.
+## 4. How We Collect Personal Information
 
-- Service Provider means any natural or legal person who processes the data on behalf of the Company. It refers to third-party companies or individuals employed by the Company to facilitate the Service, to provide the Service on behalf of the Company, to perform services related to the Service or to assist the Company in analyzing how the Service is used. For the purpose of the GDPR, Service Providers are considered Data Processors.
+### 4.1 Directly from you
 
-- Third-party Social Media Service refers to any website or any social network website through which a User can log in or create an account to use the Service.
+We may collect information when you submit a form or enquiry through our website, contact us by email or telephone, participate in a telephone survey, respond to a question asked by our staff, or otherwise communicate with us.
 
-- Usage Data refers to data collected automatically, either generated by the use of the Service or from the Service infrastructure itself (for example, the duration of a page visit).
+### 4.2 Through telephone surveys and calls
 
-- Website refers to BLUEE LEAD MARKETING LIMITED, accessible from [https://blueelead.com/](https://blueelead.com/)
+During a telephone survey or call, we may ask questions relevant to the campaign or enquiry. We may record calls and create notes or outcome records for quality assurance, training, compliance, security, complaint handling and to evidence what was said. Where required, we will provide an appropriate notice about recording and the purpose of the call.
 
-- You means the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable.
-Under GDPR (General Data Protection Regulation), you can be referred to as the Data Subject or as the User as you are the individual using the Service.
+### 4.3 From third-party suppliers and partners
 
-Collecting and Using Your Personal Data
+We may receive personal information from third-party data suppliers, marketing providers, lead-generation partners, sub-affiliates or other organisations. Where we receive information from a third party, we seek to establish the source of the information, the circumstances in which it was collected, the privacy information given to individuals, the permissions or other lawful basis relied upon, and whether the information may be used for the intended campaign and communication channel.
 
-=======================================
+For the proposed Quickleapclaims motor finance and PCP campaign, our historical purchased data source is MAK Leads Limited (2025). The original collection and permission evidence is being obtained and reviewed before campaign use.
 
-Types of Data Collected
+Receiving information from a supplier does not automatically mean that the information is suitable for every purpose, recipient or communication channel. We assess available evidence and applicable legal requirements before using it.
 
-———————–
+## 5. Purposes for Which We Use Personal Information
 
-Personal Data
+Subject to applicable law and the information provided at the point of collection, we may use personal information to:
 
-~~~~~~~~~~~~~
+- conduct telephone surveys, market research and customer or consumer enquiries;
 
-While using Our Service, We may ask you to provide us with certain personally identifiable information that can be used to contact or identify you. Personally identifiable information may include, but is not limited to:
+- understand and record the answers, preferences and requirements you communicate to us;
 
-- First name and last name
+- generate, validate, qualify, manage and transmit enquiries or leads to an identified client or campaign partner;
 
-- Phone number
+- check whether an enquiry meets campaign criteria and reduce inaccurate, incomplete, duplicate or unsuitable records;
 
-- Address, State, Province, ZIP/Postal code, City
+- maintain records of contact preferences, consent, objections, opt-outs and suppression requests;
 
-- Usage Data
-Usage Data
+- record and review calls for quality assurance, training, compliance, security, dispute resolution and audit purposes;
 
-~~~~~~~~~~
+- respond to enquiries, complaints, requests and the exercise of data-protection rights;
 
-Usage Data is collected automatically when using the Service.
+- operate, administer, secure and improve our website, systems, services and business processes;
 
-Usage Data may include information such as Your Device’s Internet Protocol address (e.g. IP address), browser type, browser version, the pages of our Service that You visit, the time and date of Your visit, the time spent on those pages, unique device identifiers and other diagnostic data.
+- detect, investigate and prevent fraud, misuse, security incidents and other unlawful activity;
 
-When You access the Service by or through a mobile device, We may collect certain information automatically, including, but not limited to, the type of mobile device You use, Your mobile device unique ID, the IP address of Your mobile device, Your mobile operating system, the type of mobile Internet browser You use, unique device identifiers and other diagnostic data.
+- comply with legal and regulatory obligations, respond to lawful requests and establish, exercise or defend legal claims.
 
-We may also collect information that your browser sends whenever you visit our Service or when you access the Service by or through a mobile device.
+We will not use personal information for a materially different purpose unless we have a lawful basis to do so and, where required, provide further information or obtain permission.
 
-Tracking Technologies and Cookies
+## 6. PCP and Motor-Finance Enquiries — Specific Data Route
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+For relevant PCP or motor-finance enquiries, Bluee Lead may transfer the relevant enquiry and contact information to QUICKLEAP LTD, trading as Quickleapclaims, for the purpose of reviewing and handling the enquiry.
 
-We use Cookies and similar tracking technologies to track the activity on Our Service and store certain information. Tracking technologies used are beacons, tags, and scripts to collect and track information and to improve and analyze Our Service.
+Quickleapclaims may decide whether the enquiry is suitable for further assessment and may, where appropriate, refer it onward to M. R. Consumer Services Limited, trading as Mis-sold Expert (FCA Firm Reference Number 838452; website: https://www.mis-soldexpert.co.uk), so that Mis-sold Expert can assess whether there may be a potential motor-finance claim and whether it can offer relevant assistance.
 
-You can instruct your browser to refuse all Cookies or to indicate when a Cookie is being sent. However, if you do not accept Cookies, You may not be able to use some parts of our Service.
+The route described above is: you / source → Bluee Lead → Quickleapclaims → (where appropriate) Mis-sold Expert. Bluee Lead’s transfer is to Quickleapclaims. Any subsequent transfer to Mis-sold Expert is made through Quickleapclaims; Bluee Lead does not describe this arrangement as a direct transfer from Bluee Lead to Mis-sold Expert.
 
-Cookies can be “Persistent” or “Session” Cookies. Persistent Cookies remain on your personal computer or mobile device when you go offline, while Session Cookies are deleted as soon as you close your web browser. Learn more about cookies: [All about Cookies]
+The inclusion of an organisation in this Policy is for transparency. It does not, by itself, amount to consent, prove that consent was obtained, or authorise telephone, email or SMS marketing. Each organisation must establish and document its own lawful basis and comply with applicable data-protection and electronic-marketing rules before contacting an individual. Mis-sold Expert may contact you by telephone, email or SMS to discuss your potential claim, subject to the applicable legal requirements and permissions for each channel.
 
-(https:/[/www.termsfeed.com/blog/cookies/).](http://www.termsfeed.com/blog/cookies/))
+We do not rely on general partner wording alone as permission for claims-management marketing calls. Such calls require appropriate prior consent; we will not use a record for this activity unless the required permission is established.
 
-We use both session and persistent Cookies for the purposes set out below:
+## 7. Who We Share Personal Information With
 
-- Necessary / Essential Cookies Type: Session Cookies Administered by: Us
-Purpose: These Cookies are essential to provide you with services available through the Website and to enable you to use some of its features. They help to authenticate users and prevent fraudulent use of user accounts. Without these Cookies, the services that you have asked for cannot be provided, and we only use these Cookies to provide you with those services.
+We may disclose personal information only where there is an appropriate lawful basis, the disclosure is consistent with the information provided to the individual, and the disclosure is necessary for the relevant purpose. Depending on the circumstances, recipients may include:
 
-- Cookies Policy / Notice Acceptance Cookies Type: Persistent Cookies
-Administered by: Us
+- the client or campaign partner to whom an enquiry is submitted, including QUICKLEAP LTD trading as Quickleapclaims for the PCP/motor-finance route described in section 6;
 
-Purpose: These Cookies identify if users have accepted the use of cookies on the Website.
+- a further recipient to whom a campaign partner refers an enquiry, where that onward referral is undertaken by the campaign partner and is supported by the relevant privacy information and lawful basis;
 
-- Functionality Cookies Type: Persistent Cookies Administered by: Us
-Purpose: These Cookies allow us to remember choices you make when you use the Website, such as remembering your login details or language preference. The purpose of these Cookies is to provide you with a more personal experience and to avoid you having to re-enter your preferences every time you use the Website.
+- our service providers and processors, such as providers of telephony, call recording, hosting, IT support, security, quality assurance, data management and business administration;
 
-For more information about the cookies we use and your choices regarding cookies, please visit our Cookies Policy or the Cookies section of our Privacy Policy.
+- professional advisers, auditors, insurers and legal representatives where reasonably necessary;
 
-Use of Your Personal Data
+- regulators, law-enforcement bodies, courts, public authorities or other parties where disclosure is required or permitted by law;
 
-————————-
+- a prospective or actual purchaser, investor or successor entity in connection with a business sale, merger, restructuring or transfer, subject to appropriate safeguards.
 
-The Company may use Personal Data for the following purposes:
+Where we share information for lead-generation, referral or marketing-related purposes, the sharing must be consistent with the relevant collection information, lawful basis, permissions and applicable law.
 
-- To provide and maintain our Service, including to monitor the usage of our Service.
+### 7.1 Industry Sectors and Categories of Partners
 
-- To manage your Account: to manage your registration as a user of the Service. The Personal Data you provide can give you access to different functionalities of the Service that are available to you as a registered user.
+Depending on your survey responses, preferences and the applicable permissions, relevant recipients may operate in the following sectors: automotive, charity, gaming, leisure, financial products, insurance, health and mobility, home improvements, wills, funeral plans, claims management, mail order, market research, media, retail, telecommunications, travel, lifestyle, public sector and utilities.
 
-- For the performance of a contract: the development, compliance and undertaking of the purchase contract for the products, items or services you have purchased or of any other contract with us through the Service.
+- Charity — animal, health, children’s, humanitarian and environmental charities.
 
-- To contact You: To contact You by email, telephone calls, SMS, or other equivalent forms of electronic communication, such as a mobile application’s push notifications regarding updates or informative communications related to the functionalities, products or contracted services, including the security updates, when necessary or reasonable for their implementation.
+- Finance — banks, lenders, credit providers, savings, pensions, PCP and housing disrepair claims, and vehicle leasing.
 
-- To provide you with news, special offers and general information about
-other goods, services and events which we offer that are similar to those that you have already purchased or enquired about unless you have opted not to receive such information.
+- Gambling — lotteries, betting, online casinos, bingo and poker platforms, subject to applicable age and marketing restrictions.
 
-- To manage your requests: To attend and manage your requests to us. We may share your personal information in the following situations:
+- General and lifestyle — property, telecommunications, tracing, identity and fraud prevention, education, health and wellbeing, leisure and publications.
 
-- With Service Providers: We may share your personal information with Service Providers to monitor and analyze the use of our Service, to contact you.
+- Insurance — car, home, travel, life, pet, boiler and private medical insurance.
 
-- For Business transfers: We may share or transfer Your personal information connection with, or during negotiations of, any merger, sale of Company assets, financing, or acquisition of all or a portion of our business to another company.
+- Claims management — potential mis-sold PPI, packaged bank accounts, investments, credit card or bank charges, mortgages, pensions and motor finance claims, where applicable. We check relevant regulatory permissions where required. Information about FCA-regulated firms is available at https://register.fca.org.uk/.
 
-- With Affiliates: We may share your information with our affiliates, in which case we will require those affiliates to honor this Privacy Policy. Affiliates include our parent company and any other subsidiaries, joint venture partners or other companies that we control or that are under common control with us.
+### 7.2 Survey Sponsors and Campaign Partners
 
-- With Business partners: We may share your information with our business partners to offer you certain products, services or promotions.
-
-- With other users: when you share personal information or otherwise interact in the public areas with other users, such information may be viewed by all users and may be publicly distributed outside. If you interact with other users or register through a Third-Party Social Media Service, Your contacts on the Third-Party Social Media Service may see your name, profile, pictures and description of your activity. Similarly, other users will be able to view descriptions of your activity, communicate with you and view your profile.
-Retention of Your Personal Data
-
-——————————-
-
-The Company will retain Your Personal Data only for as long as is necessary for the purposes set out in this Privacy Policy. We will retain and use Your
-
-Personal Data to the extent necessary to comply with our legal obligations (for example, if we are required to retain your data to comply with applicable laws), resolve disputes, and enforce our legal agreements and policies. The Company will also retain Usage Data for internal analysis purposes.
-
-Usage Data is generally retained for a shorter period of time, except when this data is used to strengthen the security or to improve the functionality of Our Service, or we are legally obligated to retain this data for longer
-
-time periods.
-
-Transfer of Your Personal Data
-
-——————————
-
-Your information, including Personal Data, is processed at the Company’s operating offices and in any other places where the parties involved in the processing are located. It means that this information may be transferred to
-
-— and maintained on — computers located outside of Your state, province, country or other governmental jurisdiction where the data protection laws may differ
-
-than those from Your jurisdiction. Your consent to this Privacy Policy followed by your submission of such information represents your agreement to that transfer.
-
-The Company will take all steps reasonably necessary to ensure that Your data is treated securely and in accordance with this Privacy Policy and no transfer of Your Personal Data will take place to an organization or a country unless there are adequate controls in place including the security of Your data and other personal information.
-
-Depending on your answers, your data may be shared with Claims Management organizations (Mis-sold PPI, Packaged Bank Accounts, Investments, Credit Card/Bank Charges, Mortgages and Pensions). We only work with organizations authorized by the Claims Management Regulator. For more information see[www.claimsregulation.gov.uk](http://www.claimsregulation.gov.uk/)
-
-Other industry types you can expect your data to be supplied to be: Automotive, Charity, Gaming, Leisure, Financial Products, Insurance, Health/Mobility, Home Improvements, Wills, Funeral Plans, Claims Management, Mail Order, Market Research, Media, Retail, Telecoms, Travel, Lifestyle, Public Sector and Utilities.
-
- 
-
-Example Categories of Partners:
-
-Charity – animal, health, children’s, humanitarian, or environmental charities
-
-Finance – banks, lenders, credit providers, savings, pensions, PCP or Housing Disrepair claims, vehicle leasing
-
-Gambling – lotteries, betting, online casino, bingo, or poker platforms
-
-General & Lifestyle – property, telecoms, tracing, ID & fraud, education, health & wellbeing, leisure, publications
-
-Insurance – car, home, travel, life, pet, boiler, or private medical insurance
-
- 
-
-Our survey sponsors which also include:-
+The following directory identifies organisations listed in connection with our survey and marketing activities, including historical and proposed relationships. Inclusion does not mean that every organisation currently receives personal information. We share information only with relevant, approved recipients where the applicable lawful basis, permissions and regulatory requirements are satisfied. The specific onward referral arrangement for Mis-sold Expert is explained in section 6.
 
 - HomeShield Direct Ltd
-- Repair & Assure limited.
+
+- Repair & Assure Limited
+
 - Scottish Power
+
 - Bulb Energy
+
 - Care 2 Cover
+
 - Your Lotto Services UK
+
 - ESB Energy
+
 - Octopus Energy
+
 - Niagara Health Care
+
 - Niagara Therapies
+
 - Voxology
+
 - NHC Holdings Limited
+
 - Healthier Intermediaries
+
 - Retirement Wise
+
 - O2
+
 - Club La Costa
+
 - Utilita Energy Limited
+
 - Nabuh Energy
+
 - Boost Power
+
 - Green Star Energy
+
 - Together Energy
+
 - Sky UK Limited
+
 - Carphone Warehouse
+
 - Shell Energy Limited
+
 - Orbit Energy
+
 - Go Groopie
+
 - MEH MARKETING LIMITED
+
+- QUICKLEAP LTD trading as Quickleapclaims
+
+- M. R. Consumer Services Limited, trading as Mis-sold Expert (onward recipient through Quickleapclaims)
+
 - Discount Experts
+
 - Synergy Consumer Club
+
 - FIFTYEIGHTAM MARKETING STREET PRIVATE LIMITED (58AM)
+
 - OutSpot
+
 - POP SHELL Energy
+
 - ME Expert Limited
+
 - Switchyourprovider
-- Carphone Warehouse
+
 - Total Mortgage Solutions
-- NHC Holdings LTD
-- Niagra Therapy
+
 - Ovo Energy
+
 - 3 Mobile
+
 - Avalon Trustees Limited
+
 - Centrica
+
 - Globacare
+
 - PMDSC Ltd.
+
 - Switch Experts
+
 - Surecover
+
 - Super free slot games
-- 
-Our data may be used for analytical purposes. Your data may also be used in conjunction with data we may have received from other sources in order to personalize and target communication to you better, and we may share information with other companies for the same reason.
 
-Marketing Service Providers are companies who collect data from Data Controllers, such as ourselves, and help their clients tailor products and services which best suit your needs. They may also use your data for fraud prevention. The Marketing Services Providers we work with are strictly limited to only those organizations we have completed checks on and who will process your data in strict compliance with all laws, regulations and guidance with regard to Data Protection. We will share your data under strict license terms with the Marketing Services Providers listed below, who like us, will use it to create products and services to help organizations better understand the likely characteristics of their customers; communicate with them more effectively; and find others like them across a range of marketing channels. Our Marketing Service Providers include:
+### 7.3 Marketing Service Providers
 
-Aura Media Group Limited – https://[www.auramediagroup.co.uk/privacy-](http://www.auramediagroup.co.uk/privacy-) policy
+Marketing service providers may help organisations understand customer requirements, tailor relevant products and services, validate information, prevent fraud and communicate more effectively across permitted marketing channels. Where we engage such providers, we assess their role, applicable permissions and safeguards, and establish appropriate contractual arrangements. The following directory includes providers identified in our marketing arrangements, including historical relationships; it does not establish that each provider is currently engaged or receives your information.
 
-Future Choice Marketing Survey
+- Aura Media Group Limited — Privacy information / website
 
-–[http://futurechoicemarketingsurvey.co.uk/privacy-policy/](http://futurechoicemarketingsurvey.co.uk/privacy-policy/) Lead 365 Limited –[http://www.lead365.co.uk/privacy-policy/](http://www.lead365.co.uk/privacy-policy/)
+- Future Choice Marketing Survey — Privacy information / website
 
-Choose Leads Limited – https:/[/www.chooseleads.co.uk/wp-](http://www.chooseleads.co.uk/wp-) content/uploads/2019/09/Privacy-Policy.pdf
+- Lead 365 Limited — Privacy information / website
 
-Marketing Town – https://m-t.io/privacy-policy
+- Choose Leads Limited — Privacy information / website
 
-Perfect Ingenuity Limited – https://[www.perfectingenuity.com/privacy-](http://www.perfectingenuity.com/privacy-) policy.html
+- Marketing Town — Privacy information / website
 
-Straight Forward Media – https://[www.sfmd.co.uk/privacy](http://www.sfmd.co.uk/privacy)
+- Perfect Ingenuity Limited — Privacy information / website
 
-The Lead People Limited – https://[www.theleadpeopleltd.com/privacy-policy](http://www.theleadpeopleltd.com/privacy-policy) Whitegold Media Limited –[http://www.whitegoldmedia.com/privacy-policy/](http://www.whitegoldmedia.com/privacy-policy/) Scottish Power – https:/[/www.scottishpower.co.uk/legal/privacy-policy](http://www.scottishpower.co.uk/legal/privacy-policy) Octopus Energy Limited – https://octopus.energy/policies/privacy-policy/
+- Straight Forward Media — Privacy information / website
 
-ESB Energy – https:/[/www.esbenergy.co.uk/our-policies](http://www.esbenergy.co.uk/our-policies) Bulb Energy – https://bulb.co.uk/privacy/
+- The Lead People Limited — Privacy information / website
 
-Data Blazers Inc. – https://datablazersph.com/privacy-policy-2/ Matters Family – https://mhcimatters-ph.com/
+- Whitegold Media Limited — Privacy information / website
 
-O2 – https://[www.o2.co.uk/termsandconditions/privacy-policy/](http://www.o2.co.uk/termsandconditions/privacy-policy/)
+- Scottish Power — Privacy information / website
 
-In sharing your data with Marketing Services Providers, we rely on a lawful ground called ‘legitimate interest’, as our business depends on our ability to partner with third parties who process personal data for marketing-related reasons.
+- Octopus Energy Limited — Privacy information / website
 
-Your data may be shared and combined with other companies who hold your personal data, and we may use information from other sources to add to data we already hold. This information may help us to improve our ability to service your needs on a personalized basis, by helping us to learn more about you and your purchasing habits and allowing us to let you know about offers you might be interested in.
+- ESB Energy — Privacy information / website
 
-Your data may be used for data validation, enhancement, information verification, suppression, tracing and to the extent permitted by law, individual reference or lookup services, by BLUEE LEAD MARKETING LIMITED and 3rd parties.
+- Bulb Energy — Privacy information / website
 
-Please remember that you can de-register or Opt-out at any time. Furthermore you can request suppression of your details from BLUEE LEAD MARKETING LIMITED database if you would prefer us not to use your information for any of the above.
+- Data Blazers Inc. — Privacy information / website
 
-You can also request to know what personal information BLUEE LEAD MARKETING LIMITED holds about you, by writing in person to us at the address below asking for a subject access request.
+- Matters Family — Privacy information / website
 
-Disclosure of Your Personal Data Your Rights as a Data Subject
+- O2 — Privacy information / website
 
-——————————–
+### 7.4 Analytics, Data Matching and Validation
 
-Under data protection law you have rights regarding how we process your data.
+Where lawful and consistent with the information provided to you, we may analyse information, combine it with information from other sources, and use it to understand preferences and improve the relevance of communications. We may also use information for data validation, enhancement, verification, suppression, fraud prevention, tracing and reference or lookup services where legally permitted and necessary for the stated purpose.
 
-You are not required to pay any charge for exercising your rights. We have one month to respond to you, and you may be asked for ID to confirm you identity.
+Where legitimate interests are relied upon for a particular activity, we assess necessity and balance those interests against your rights and reasonable expectations. Legitimate interests do not override requirements for consent under electronic marketing law. We do not treat inclusion in this directory as permission to disclose information or contact you.
 
-To exercise any of the following rights, please use the contact details supplied at the bottom of this page.
+You may opt out of direct marketing or request suppression of your details at any time using the contact information in section 22. You may also request access to the personal information we hold about you, as explained in section 18.
 
-Right of access
+## 8. Telephone Calls, Call Recording and Electronic Communications
 
-———————
+We may contact individuals by telephone in connection with surveys, enquiries, verification, service administration, quality assurance or a campaign purpose explained at the time of collection.
 
-you have the right to ask us for copies of your personal information. This right always applies. There are some exemptions, which means you may not always receive all the information we process.
+Calls may be recorded and monitored for quality assurance, staff training, compliance, security, complaint investigation, dispute resolution and evidence of the interaction. Call recordings may include the information you provide during the call.
 
-Right of rectification
+Where email or SMS communication is proposed, we will use those channels only where the relevant legal requirements and permissions or other applicable conditions are met. Permission or a lawful basis for one channel does not automatically establish permission for another channel.
 
-—————————–
+You can object to direct marketing or ask us to stop marketing contact. We will record and apply the request to the relevant systems and processes. A suppression record may be retained so that we can respect your request and avoid contacting you again in error.
 
-You have the right to ask us to rectify information you think is inaccurate. You also have the right to ask us to complete information you think is incomplete. This right always applies.
+## 9. Lawful Bases for Processing
 
-Business Transactions
+We process personal information only where a lawful basis applies. Depending on the activity and circumstances, the relevant basis may include:
 
-~~~~~~~~~~~~~~~~~~~~~
+- Consent: where you have given a freely given, specific, informed and unambiguous indication that you agree to a particular use of your personal information.
 
-If the Company is involved in a merger, acquisition or asset sale, Your Personal Data may be transferred. We will provide notice before Your Personal Data is transferred and becomes subject to a different Privacy Policy.
+- Legitimate interests: where processing is necessary for a legitimate interest pursued by us or a third party, and that interest is not overridden by your rights and interests. We consider the nature of the processing, your reasonable expectations and the potential impact on you.
 
-Law enforcement
+- Contract or steps requested before entering into a contract: where processing is necessary to perform a contract with you or take steps you request before entering into one.
 
-~~~~~~~~~~~~~~~
+- Legal obligation: where processing is necessary for us to comply with a legal obligation.
 
-Under certain circumstances, the Company may be required to disclose Your Personal Data if required to do so by law or in response to valid requests by public authorities (e.g. a court or a government agency).
+- Vital interests or public task: where the relevant legal conditions apply.
 
-Other legal requirements
+The lawful basis may differ between activities. For example, the basis for maintaining a suppression record may differ from the basis for making a marketing call. Where consent is relied upon, we will retain appropriate evidence of what was agreed, when and how it was obtained, and the purposes and channels covered.
 
-~~~~~~~~~~~~~~~~~~~~~~~~
+## 10. Direct Marketing, Preferences and Opting Out
 
-The Company may disclose Your Personal Data in the good faith belief that such action is necessary to:
+You can ask us not to use your personal information for direct marketing at any time. You may do this by using any unsubscribe or opt-out method provided in a communication, contacting us using the details in section 22, or telling a caller that you do not wish to receive further marketing contact.
 
-- Comply with a legal obligation
+We will take reasonable steps to apply your request to the relevant records, systems and campaign processes. We may retain a limited suppression record containing information necessary to ensure that your preference is respected. A suppression record is not retained to continue marketing to you.
 
-- Protect and defend the rights or property of the Company
+Where we rely on consent, you may withdraw it at any time. Withdrawal does not affect the lawfulness of processing carried out before withdrawal. Where we rely on another lawful basis, you may have the right to object, including an unconditional right to object to processing for direct marketing.
 
-- Prevent or investigate possible wrongdoing in connection with the Service
+## 11. Data Retention
 
-- Protect the personal safety of Users of the Service or the public
+We keep personal information only for as long as reasonably necessary for the purpose for which it was collected, taking account of legal, regulatory, operational, security and dispute-resolution requirements.
 
-- Protect against legal liability
-Security of Your Personal Data
+Customer and lead records, survey responses, consent/source records and call recordings are retained for 12 months from the relevant collection or recording date. At the end of the applicable 12-month period, the information will be securely deleted or irreversibly anonymised, unless a longer period is required or permitted for a specific legal obligation, regulatory requirement, investigation, complaint, dispute or legal claim.
 
-——————————
+Where a limited record must be retained to honour an opt-out or suppression request, we may retain the minimum information needed for that purpose. Backup copies may remain for a limited period as part of secure backup cycles and will be overwritten or deleted in accordance with the applicable backup process.
 
-The security of Your Personal Data is important to us, but remember that no method of transmission over the Internet, or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect Your Personal Data, We cannot guarantee its absolute security.
+## 12. International Processing and Transfers
 
-The security of your personal data is essential to us and to protect your data, we take a number of important measures, including the following:
+Bluee Lead is a company registered in the United Kingdom and has operational activities and personnel in India. Personal information may therefore be accessed or processed by authorised personnel in the United Kingdom, India or other locations where our approved service providers operate.
 
-- limiting access to your personal data to those employees, agents, contractors, and other third parties with a legitimate need to know and ensuring that they are subject to duties of confidentiality;
+Where personal information is transferred outside the United Kingdom, we will identify the relevant transfer, assess the applicable legal requirements and put in place an appropriate transfer mechanism and safeguards where required. Depending on the circumstances, this may include the UK International Data Transfer Agreement, the UK Addendum to the EU Standard Contractual Clauses, an adequacy regulation or another legally recognised mechanism.
 
-- procedures for dealing with data breaches (the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to, your personal data) including notifying you and/or the Information Commissioner’s Office where we are legally required to do so;
-When you participate and opt-in and agree to be contacted based on your preferences, you also agree to Future Choice Marketing Survey and the marketing service providers related to your responses to use your details and supply them to other organizations specific to the purpose of sending you information, offers and promotions or lifestyle offers based on your preferences or profile.
+A general acknowledgement of this Privacy Policy is not, by itself, a transfer mechanism or a substitute for any safeguard required by law. We will take reasonable steps to ensure that personal information remains protected when processed or transferred internationally.
 
-GDPR Privacy
+## 13. Cookies and Similar Technologies
 
-============
+Our website may use cookies and similar technologies to operate the website, remember preferences, understand website usage, maintain security and improve functionality. Cookies are small files stored on your device. Some cookies are temporary and expire when you close your browser; others remain for a longer period.
 
-Legal Basis for Processing Personal Data under GDPR
+Depending on the cookies actually deployed, they may include:
 
-—————————————————
+- Strictly necessary cookies, which are required for core website operation, security or a function you have requested.
 
-We may process Personal Data under the following conditions:
+- Preference or functionality cookies, which remember settings such as language or other choices.
 
-- Consent: You have given your consent for processing Personal Data for one or more specific purposes.
+- Analytics or performance cookies, which help us understand how visitors use the website.
 
-- Performance of a contract: Provision of Personal Data is necessary for the performance of an agreement with you and/or for any pre contractual obligations thereof.
+- Advertising or tracking technologies, if used, which may measure or support advertising and campaign activity.
 
-- Legal obligations: Processing Personal Data is necessary for compliance with a legal obligation to which the Company is subject.
+Non-essential cookies or similar technologies will be used only in accordance with applicable cookie and privacy requirements, including obtaining consent where required. You can also manage cookies through your browser settings. Blocking some cookies may affect website functionality.
 
-- Vital interests: Processing Personal Data is necessary in order to protect your vital interests or of another natural person.
+## 14. Website Analytics and Technical Information
 
-- Public interests: Processing Personal Data is related to a task that is carried out in the public interest or in the exercise of official
-authority vested in the Company.
+When you visit our website, we may automatically receive technical and usage information from your browser or device. This may include your IP address, device and browser type, operating system, pages visited, visit dates and times, referring pages and diagnostic information.
 
-- Legitimate interests: Processing Personal Data is necessary for the purposes of the legitimate interests pursued by the Company.
-In any case, the Company will gladly help to clarify the specific legal basis that applies to the processing, and in particular whether the provision of Personal Data is a statutory or contractual requirement, or a requirement necessary to enter into a contract.
+We use this information to operate and secure the website, identify technical problems, understand general usage patterns and improve our online services. Where analytics or similar tools use non-essential cookies or identifiers, the requirements in section 13 apply.
 
-Your Rights under the GDPR
+## 15. Data Accuracy and Your Responsibilities
 
-————————–
+We take reasonable steps to keep personal information accurate and relevant for the purpose for which it is used. Please tell us if your contact details or other information you have provided changes, or if you believe information we hold about you is inaccurate.
 
-The Company undertakes to respect the confidentiality of Your Personal Data and to guarantee you can exercise your rights.
+Where information is received from a third party, we may take reasonable steps to check its accuracy and source. We cannot guarantee the accuracy of information supplied by an external organisation, but we will consider correction requests and take appropriate action.
 
-You have the right under this Privacy Policy.
+## 16. Security of Personal Information
 
-- Request access to Your Personal Data. The right to access, update or delete the information we have on you. Whenever made possible, you can access, update or request deletion of Your Personal Data directly within your account settings section. If you are unable to perform these actions yourself, please contact us to assist you. This also enables you to receive a copy of the Personal Data We hold about you.
+We use appropriate technical and organisational measures designed to protect personal information against accidental or unlawful destruction, loss, alteration, unauthorised disclosure or access. Measures may include access controls, role-based permissions, confidentiality obligations, staff procedures, system security, monitoring, backups and processes for handling security incidents.
 
-- Request correction of the Personal Data that we hold about you. You have the right to have any incomplete or inaccurate information we hold about you corrected.
+Access to personal information is limited to personnel and service providers who need it for an authorised business purpose and who are subject to appropriate confidentiality obligations.
 
-- Object to processing of Your Personal Data. This right exists where We are relying on a legitimate interest as the legal basis for Our processing and there is something about Your particular situation, which makes You want to object to our processing of Your Personal Data on this ground. You also have the right to object where we are processing Your Personal Data for direct marketing purposes.
+No method of transmission over the internet or electronic storage is completely secure. We cannot guarantee absolute security, but we work to maintain safeguards appropriate to the nature of the information and the risks involved.
 
-- Request erasure of Your Personal Data. You have the right to ask us to delete or remove Personal Data when there is no good reason for us to continue processing it.
+We maintain procedures for identifying, assessing, managing and, where legally required, reporting personal-data breaches to the relevant regulator and affected individuals.
 
-- Request the transfer of Your Personal Data. We will provide to you, or to a third-party you have chosen, Your Personal Data in a structured, commonly used, machine-readable format. Please note that this right only applies to automated information which You initially provided consent for Us to use or where We used the information to perform a contract with You.
+## 17. Data Processors and Service Providers
 
-- Withdraw your consent. You have the right to withdraw your consent on using your Personal Data. If you withdraw your consent, we may not be able to provide you with access to certain specific functionalities of the Service.
-Exercising of Your GDPR Data Protection Rights
+We may use carefully selected service providers to process personal information on our behalf. These may include providers of telephone systems, call recording, hosting, cloud services, IT support, security, CRM, data management, quality assurance and business administration.
 
-———————————————-
+Where a provider acts as our processor, we require appropriate contractual terms and security measures, including instructions governing the processing, confidentiality, security, assistance with data-subject rights and deletion or return of information when the service ends, as applicable.
 
-You may exercise your rights of access, rectification, cancellation and opposition by contacting us. Please note that we may ask you to verify your identity before responding to such requests. If you make a request, we will try our best to respond to you as soon as possible.
+## 18. Your Data-Protection Rights
 
-You have the right to complain to a Data Protection Authority about Our collection and use of Your Personal Data.
+Depending on the circumstances and subject to legal exemptions, you may have the right to:
 
-Your California Privacy Rights (California’s Shine the Light law)
+- Access your personal information and receive a copy of it.
 
-=======================================================
+- Request correction of inaccurate or incomplete information.
 
-==========
+- Request erasure of personal information where the legal conditions are met.
 
-Under California Civil Code Section 1798 (California’s shine the Light law), California residents with an established business relationship with us can request information once a year about sharing their Personal Data with third parties for the third parties’ direct marketing purposes. If you’d like to request more information under the California Shine the Light law, and if you are a California resident, you can contact us using the contact information provided below.
+- Request restriction of processing in certain circumstances.
 
-California Privacy Rights for Minor Users (California Business and Professions Code Section 22581)
+- Object to processing based on legitimate interests, including an unconditional right to object to direct marketing.
 
-=======================================================
+- Withdraw consent where processing is based on consent.
 
-==========================================
+- Request portability of certain information you provided, where the legal conditions for portability are met.
 
-California Business and Professions Code section 22581 allow California residents under the age of 18 who are registered users of online sites, services or applications to request and obtain removal of content or information they have publicly posted. To request removal of such data, and if you are a California resident, you can contact us using the contact information provided below, and include the email address associated with your account. Be aware that your request does not guarantee complete or comprehensive removal of content or information posted online and that the law may not permit or require removal in certain circumstances.
+- Complain to the UK Information Commissioner’s Office (ICO) or another competent supervisory authority.
 
-Links to Other Websites
+These rights are not absolute and may be subject to exemptions or conditions under applicable law. We may need to verify your identity before responding. We will respond within the time required by law and will tell you if an extension or exemption applies.
 
-=======================
+You will normally not be charged for exercising your rights. We normally respond within one month, subject to applicable statutory extensions and exceptions. We may request proportionate information to verify your identity.
 
-Our Service may contain links to other websites that are not operated by us. If you click on a third party link, you will be directed to that third party’s site.
+To exercise a right, contact us using the details in section 22. You may also complain to the ICO through https://ico.org.uk/make-a-complaint/.
 
-We strongly advise you to review the Privacy Policy of every site you
+## 19. Children
 
-visit. We have no control over and assume no responsibility for the content, privacy policies or practices of any third party sites or services.
+Our lead-generation and telephone-survey activities are not intended to target children. We do not knowingly seek to collect personal information from children for these activities. If you believe a child has provided personal information to us, please contact us so that we can assess and take appropriate action.
 
-Changes to this Privacy Policy
+## 20. Third-Party Websites
 
-==============================
+Our website may contain links to websites operated by third parties. We do not control those websites and are not responsible for their content, security or privacy practices. If you follow a third-party link, you should read the privacy information published by that organisation.
 
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
+## 21. Changes to This Privacy Policy
 
-We will let you know via email and/or a prominent notice on Our Service, prior to the change becoming effective and update the “Last updated” date at the top of this Privacy Policy.
+We may update this Policy from time to time to reflect changes in our services, business operations, technology or legal requirements. The updated version will be published on our website with a revised “Last updated” date. Where a change is material and the law requires it, we will take additional steps to bring the change to your attention.
 
-You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
+Please review this Policy periodically so that you remain informed about how we handle personal information.
 
-Contact Us
+## 22. Contact Us
 
-==========
+If you have questions about this Policy, want to exercise your data-protection rights, or wish to make a privacy complaint, you can contact:
 
-If you have any questions about this Privacy Policy, You can contact us:
-
-- By email: dilip@blueelead.com
-
-- By visiting this page on our website: [https://blueelead.com/](https://blueelead.com/)
-
-- By phone number: +91 9073828784
-
-- By mail: 71–75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ
-
-**
+BLUEE LEAD MARKETING LIMITED  
+Email: dilip@blueelead.com  
+Telephone: +91 9073828784  
+Website: https://blueelead.com  
+Postal address: 71–75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ
